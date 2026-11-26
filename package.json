@@ -1,0 +1,9 @@
+{
+  "name": "network-checker",
+  "version": "1.0.0",
+  "description": "Office Network Checker Tool",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
